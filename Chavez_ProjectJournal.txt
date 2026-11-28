@@ -1,0 +1,7 @@
+Hugo Chavez
+Java, Fall 2026
+
+11/28/2026
+Plan for the next week:
+Build the core object classes with constructors, getters/setters, and input validation.
+-Write initial JUnit tests in Maven to verify the core methods work.
