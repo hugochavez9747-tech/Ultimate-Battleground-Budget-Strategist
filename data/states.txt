@@ -1,0 +1,9 @@
+# code,name,electoralVotes,margin,costMultiplier
+# margin is the campaign's current lead in points (negative = trailing); values are sample data
+AZ,Arizona,11,-1.4,1.05
+GA,Georgia,16,-1.1,1.00
+MI,Michigan,15,-0.3,1.10
+NV,Nevada,6,-0.8,1.15
+NC,North Carolina,16,-2.0,0.95
+PA,Pennsylvania,19,-0.6,1.20
+WI,Wisconsin,10,0.2,1.00
