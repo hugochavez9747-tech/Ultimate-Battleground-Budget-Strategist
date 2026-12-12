@@ -1,0 +1,5 @@
+# type,name,costPerUnit,votesPerUnit
+# type is MEDIA, MAIL, or RALLY; values are sample data
+MEDIA,TV & Digital Media,100000,1800
+MAIL,Direct Mail,40000,800
+RALLY,Campaign Rally,150000,2200
