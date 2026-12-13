@@ -4,6 +4,7 @@
  * Course: CIS171
  * IDE: IntelliJ IDEA
  * Description: Paid TV and digital media channel with diminishing returns as spending grows.
+ * I have not used unauthorized source code, either modified or unmodified
  * Resources:
  */
 

@@ -5,3 +5,8 @@ Java, Fall 2026
 Plan for the next week:
 Build the core object classes with constructors, getters/setters, and input validation.
 Write initial JUnit tests in Maven to verify the core methods work.
+
+12/13/2026
+Completed: Steps 1–6 — built the core model classes, BattlegroundLogic, and initial JUnit tests.
+Challenges: Getting the class relationships and test setup clean across multiple files took a bit of trial and error.
+Decisions: Using an abstract SpendingChannel base class makes each channel handle its own cost and reach math cleanly while keeping the state and allocation structure modular.

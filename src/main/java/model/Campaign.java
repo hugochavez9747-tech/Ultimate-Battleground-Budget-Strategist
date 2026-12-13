@@ -4,6 +4,7 @@
  * Course: CIS171 (Java)
  * IDE: IntelliJ IDEA
  * Description: Data container holding the budget, the selected states, and the allocations made.
+ * I have not used unauthorized source code, either modified or unmodified
  * Resources:
  */
 

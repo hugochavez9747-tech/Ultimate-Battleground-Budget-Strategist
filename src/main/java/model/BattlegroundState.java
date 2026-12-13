@@ -4,6 +4,7 @@
  * Course: CIS171
  * IDE: IntelliJ IDEA
  * Description: Represents one battleground state: its electoral votes, current margin, and cost multiplier.
+ * I have not used unauthorized source code, either modified or unmodified
  * Resources:
  */
 

@@ -4,6 +4,7 @@
  * Course: CIS171 (Java)
  * IDE: IntelliJ IDEA
  * Description: Direct mail channel with steady, linear returns reduced by a delivery rate.
+ * I have not used unauthorized source code, either modified or unmodified
  * Resources:
  */
 

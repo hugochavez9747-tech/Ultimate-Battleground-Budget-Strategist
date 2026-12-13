@@ -4,6 +4,7 @@
  * Course: CIS171
  * IDE: IntelliJ IDEA
  * Description: Abstract parent for the ways a campaign can spend money; subclasses define their own vote projection.
+ * I have not used unauthorized source code, either modified or unmodified
  * Resources:
  */
 
