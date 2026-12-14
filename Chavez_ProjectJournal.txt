@@ -7,6 +7,12 @@ Build the core object classes with constructors, getters/setters, and input vali
 Write initial JUnit tests in Maven to verify the core methods work.
 
 12/13/2026
-Completed: Steps 1–6 — built the core model classes, BattlegroundLogic, and initial JUnit tests.
+Built the core model classes, BattlegroundLogic, and initial JUnit tests.
 Challenges: Getting the class relationships and test setup clean across multiple files took a bit of trial and error.
 Decisions: Using an abstract SpendingChannel base class makes each channel handle its own cost and reach math cleanly while keeping the state and allocation structure modular.
+
+12/14/2026
+Added DataFileManager plus DataFileManagerTest to read states/channels and save/load scenarios.
+Challenges: Time was getting a bit tight, and managing the overall size of the project while keeping everything clean and testable took some adjustment.
+Decided to alter a few design choices and trim some of the extra features to keep the codebase focused and manageable while still covering all requirements
+Next: BattlegroundApp to finish the console menu and run end-to-end tests.
