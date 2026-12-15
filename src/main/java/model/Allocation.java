@@ -1,11 +1,6 @@
 /*
- * Author: Hugo Chavez
- * Date: 12/10/2026
- * Course: CIS171 (Java)
- * IDE: IntelliJ IDEA
- * Description: Ties a state, a spending channel, and a dollar amount together and projects the votes from it.
- * I have not used unauthorized source code, either modified or unmodified
- * Resources:
+Hugo Chavez
+Fall 2026
  */
 
 package model;

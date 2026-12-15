@@ -1,11 +1,6 @@
 /*
- * Author: Hugo Chavez
- * Date: 12/10/2026
- * Course: CIS171 (Java)
- * IDE: IntelliJ IDEA
- * Description: Business logic for validation, totals, efficiency, ratings, and scenario summaries.
-* I have not used unauthorized source code, either modified or unmodified
- * Resources:
+Hugo Chavez
+Fall 2026
  */
 
 package logic;

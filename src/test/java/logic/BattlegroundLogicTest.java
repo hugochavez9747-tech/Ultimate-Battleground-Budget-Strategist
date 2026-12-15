@@ -1,11 +1,6 @@
 /*
- * Author: Hugo Chavez
- * Date: 12/10/2026
- * Course: CIS171
- * IDE: IntelliJ IDEA
- * Description: JUnit tests for the business logic methods.
- * I have not used unauthorized source code, either modified or unmodified
- * Resources:
+Hugo Chavez
+Fall 2026
  */
 
 package logic;

@@ -16,3 +16,29 @@ Added DataFileManager plus DataFileManagerTest to read states/channels and save/
 Challenges: Time was getting a bit tight, and managing the overall size of the project while keeping everything clean and testable took some adjustment.
 Decided to alter a few design choices and trim some of the extra features to keep the codebase focused and manageable while still covering all requirements
 Next: BattlegroundApp to finish the console menu and run end-to-end tests.
+
+Final Refection
+1. Main Class Location: My main class is BattlegroundApp, located in src/main/java/driver/BattlegroundApp.java inside the driver package.
+
+2. Working Order: Yes, the project is in working order.
+
+3. Reflection on How Use of Classes Changed:
+I carried over BattlegroundApp, BattlegroundLogic, and BattlegroundLogicTest from the midterm, and added SpendingChannel (abstract) with MediaAdBuy, DirectMail, and CampaignRally, along with BattlegroundState, Allocation, Campaign, AllocationStrategy, MarginWeightedStrategy, and DataFileManager.
+Compared to my initial proposal, I consolidated separate ad/field classes into MediaAdBuy and three total channels, cut EfficiencyFirstStrategy and the strategy comparison menu option to keep the scope manageable, and replaced a Scenario class with an ArrayList<String> for saved scenario summaries.
+For relationships, Campaign has states and allocations, Allocation has a state and a channel through composition, and the channel types use inheritance from SpendingChannel.
+I made SpendingChannel abstract instead of a concrete class because a generic channel shouldn't be instantiated on its own while still sharing common fields and behavior across subclasses.
+BattlegroundLogic uses static methods and a private constructor as a utility class for stateless calculations and validation, while AllocationStrategy uses an interface so allocation algorithms can be swapped cleanly without coupling BattlegroundApp to a single strategy implementation.
+
+4. Data Files and Usage:
+I stored all data files in the data folder and handled them through DataFileManager. At startup, states.txt is read line by line to build an ArrayList<BattlegroundState>, while invalid lines are skipped and counted;
+channels.txt is read similarly to instantiate MediaAdBuy, DirectMail, or CampaignRally objects based on the type. When a scenario finishes, a summary line is appended to scenarios.txt, and choosing the option to view saved scenarios reads those lines back.
+
+5. Expected Points:
+I expect around 57 out of 60 points.
+
+6. Extra Credit:
+I did not attempt any extra credit.
+
+7 & 8. Likes, Dislikes, and Suggestions:
+I liked building this project because it brings together optimization, efficiency, and strategy around a political campaign theme, which are topics I genuinely enjoy.
+I don't have many suggestions for improvement since the overall process went smoothly and I liked how the earlier steps prepared me for the final project.

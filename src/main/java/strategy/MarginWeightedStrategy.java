@@ -1,11 +1,6 @@
 /*
- * Author: Hugo Chavez
- * Date: 12/10/2026
- * Course: CIS171 (Java)
- * IDE: IntelliJ IDEA
- * Description: Strategy that gives closer races and larger states more of the budget.
- * I have not used unauthorized source code, either modified or unmodified
- * Resources:
+Hugo Chavez
+Fall 2026
  */
 
 package strategy;

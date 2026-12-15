@@ -1,11 +1,6 @@
 /*
- * Author: Hugo Chavez
- * Date: 12/10/2026
- * Course: CIS171
- * IDE: IntelliJ IDEA
- * Description: JUnit tests for the spending channel classes and their polymorphic behavior.
- * I have not used unauthorized source code, either modified or unmodified
- * Resources:
+Hugo Chavez
+Fall 2026
  */
 
 package model;

@@ -1,11 +1,6 @@
 /*
- * Author: Hugo Chavez
- * Date: 12/10/2026
- * Course: CIS171 (Java)
- * IDE: IntelliJ IDEA
- * Description: Interface for the different ways a budget can be split across states and channels.
- * I have not used unauthorized source code, either modified or unmodified
- * Resources:
+Hugo Chavez
+Fall 2026
  */
 
 package strategy;
