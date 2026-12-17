@@ -84,7 +84,3 @@ data/                                 Text data files
 - **Polymorphism:** channels are used through `SpendingChannel` references, and budget splitting goes through the `AllocationStrategy` interface.
 - **Separation of concerns:** `BattlegroundApp` handles all console input and output, and `BattlegroundLogic` holds the business logic.
 - **Collections:** `ArrayList` holds the states, channels, allocations, and saved scenario lines.
-
-## Resources
-
-Claude (Anthropic's AI assistant) was used to help draft code and planning documents for this project.
